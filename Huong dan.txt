@@ -1,0 +1,42 @@
+══════════════ HƯỚNG DẪN CÀI ĐẶT & SỬ DỤNG ══════════════
+
+YÊU CẦU: PHP >= 7.4 (khuyến nghị 8.x, bật pdo_mysql), MySQL 5.6+/MariaDB,
+Web server Apache hoặc Nginx. (XAMPP/Localhost hoặc shared hosting đều được.)
+
+A. CÀI TRÊN LOCALHOST (XAMPP)
+ 1. Bật Apache + MySQL trong XAMPP.
+ 2. Chép thư mục phongtro vào C:\xampp\htdocs\phongtro
+ 3. Mở http://localhost/phongtro/install.php
+    - Host: localhost | Tên CSDL: phongtro_db | User: root | Pass: (để trống)
+    - Bấm "Cài đặt ngay".
+ 4. Đăng nhập: admin / admin123  →  đổi mật khẩu ngay tại "Thông tin cá nhân".
+
+B. CÀI TRÊN HOSTING (cPanel)
+ 1. Upload toàn bộ file vào public_html (hoặc thư mục con).
+ 2. Tạo database + user trong cPanel.
+ 3. Sửa 4 dòng đầu trong file config.php (DB_HOST, DB_NAME, DB_USER, DB_PASS).
+ 4. Import file database.sql qua phpMyAdmin, HOẶC mở /install.php để tự cài.
+ 5. Sau khi cài xong: XÓA file install.php để an toàn.
+
+C. QUY TRÌNH SỬ DỤNG MỖI THÁNG
+ 1. Menu "Người dùng" → tạo tài khoản cho người thuê (Tenant).
+ 2. Menu "Phòng trọ" → thêm phòng (tên, ảnh, địa chỉ, diện tích) + thêm tài sản.
+ 3. Menu "Hợp đồng" → tạo hợp đồng (tên tự đặt theo người thuê, từ ngày → đến
+    ngày theo tháng, tiền thuê/tháng).
+ 4. Menu "Chỉ số điện - nước" → nhập chỉ cũ/chỉ mới từng phòng
+    (chỉ cũ tự gợi ý = chỉ mới tháng trước).
+ 5. Menu "Hoá đơn" → tạo hoá đơn CHO THÁNG LIỀN TRƯỚC
+    (tiền thuê, điện, nước tự điền từ chỉ số; internet 80.000đ; khác 0đ;
+    tổng thu tự tính). Đánh dấu Đã/Chưa thanh toán. In hoá đơn.
+ 6. Hết hạn hợp đồng → hệ thống tự "chốt" và lưu lại theo ngày kết thúc
+    (tab "Đã kết thúc – lưu trữ"), phòng tự chuyển về "Trống".
+    Có thể bấm "Gia hạn" để kéo dài thêm N tháng.
+
+D. QUYỀN
+ - Admin: toàn quyền (phòng, hợp đồng, hoá đơn, chỉ số, người dùng, cài đặt).
+ - Tenant: chỉ quản lý Tên, CCCD, SĐT + mật khẩu của mình + xem/in hoá đơn.
+   Tenant chỉ đăng nhập được sau khi Admin tạo tài khoản.
+
+E. AN NINH
+ - Đổi mật khẩu admin mặc định, đổi mật khẩu MySQL, xoá install.php.
+ - Ảnh tải lên được đặt tên ngẫu nhiên trong thư mục uploads/.

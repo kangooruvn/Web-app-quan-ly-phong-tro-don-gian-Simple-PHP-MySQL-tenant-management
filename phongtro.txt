@@ -1,0 +1,24 @@
+phongtro/
+├── config.php            ← khai báo CSDL + helper + bảo mật
+├── database.sql          ← schema CSDL
+├── install.php           ← cài đặt tự động (nên xoá sau khi cài)
+├── index.php             ← đăng nhập
+├── logout.php
+├── dashboard.php
+├── rooms.php             ← danh sách phòng (trống/cho thuê)
+├── room_form.php         ← thêm/sửa phòng
+├── room_detail.php       ← chi tiết phòng + tài sản (tạo/sửa/xoá)
+├── contracts.php         ← hợp đồng (đang thuê/đã kết thúc)
+├── contract_form.php     ← thêm/sửa/GIA HẠN hợp đồng
+├── invoices.php          ← hoá đơn (quản lý tháng liền trước)
+├── invoice_form.php      ← tạo/sửa hoá đơn + tự tính
+├── invoice_print.php     ← in hoá đơn
+├── meters.php            ← chỉ số điện/nước theo phòng, theo tháng
+├── users.php             ← quản lý Admin/Tenant, đặt lại mật khẩu
+├── profile.php           ← thông tin cá nhân + đổi mật khẩu của mình
+├── settings.php          ← đơn giá điện, đơn giá nước bậc thang
+├── partials/header.php
+├── partials/footer.php
+├── uploads/ (index.html)
+├── make_zip.bat
+└── HƯỚNG DẪN.txt
